@@ -16,6 +16,13 @@ The team's working dashboard for selling and delivering Trellisgate's eight serv
 - **Service share:** client jobs, how each fee is divided, what each person is due, who leads each service, and messages for sharing a service page.
 - What you enter stays in your browser. It isn't put on this public page.
 
+## Books and tax
+
+- Money in and out, bank file import, invoices, profit and loss, directors' loan accounts, dividends, Corporation Tax estimate, VAT turnover check and return figures, and filing deadlines.
+- The arithmetic is in `tax.js` and the screens are in `books.js`. Rates sit in `RATE` at the top of `tax.js`. Check them each April and after a Budget.
+- It keeps records and estimates tax. It doesn't file anything with HMRC or Companies House.
+- Entries stay in your browser on this public page. Never commit a progress file, bank file or year-end pack here.
+
 ## Prices
 
 The dashboard reads the client website's price file, `prices.json` in the `trellisgate` repository. Change a price there and both sites follow. The Money tab lets you try prices first and copies the file for you.
